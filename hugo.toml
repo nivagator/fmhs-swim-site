@@ -76,10 +76,10 @@ widgets = ["dues","photos","recent","meets","wac","social","sponsors"]
     name = 'Coaches'
     pageRef = '/coaches'
     weight = 20
-[[menu.main]]
-    name = 'Calendar'
-    pageRef = '/calendar'
-    weight = 30
+# [[menu.main]]
+#     name = 'Calendar'
+#     pageRef = '/calendar'
+#     weight = 30
 [[menu.main]]
     name = 'Meets'
     pageRef = '/meet-schedule'
