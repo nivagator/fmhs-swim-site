@@ -8,7 +8,19 @@
             "event": "",
             "url": "/meets/20261029-intersquad",
             "location": "WAC",
-            "start": "2026-10-29"
+            "start": "2026-10-29",
+            "results": {
+                "resultspath": ["20261029-intersquad.pdf"],
+                "totalscores": [
+                    {
+                    "team": [
+                        {"school": "Flower Mound Navy", "points": "1247", "place": "1"},
+                        {"school": "Flower Mound White", "points": "1158", "place": "2"}
+                    ]
+                    }
+                ]
+                
+            }
         },
         {
             "title": "vs Coppell",
