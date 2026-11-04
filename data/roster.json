@@ -5,15 +5,14 @@
             "members": [
                 {"fname": "Michael", "lname": "Ciminna"},
                 {"fname": "Gabriella", "lname": "Collins"},
-                {"fname": "Mckennah", "lname": "Greer"},
+                {"fname": "McKennah", "lname": "Greer"},
                 {"fname": "Joseph", "lname": "Gross"},
-                {"fname": "Adam", "lname": "Hanselman"},
+                {"fname": "AJ", "lname": "Hanselman"},
                 {"fname": "Parker", "lname": "Kruzel"},
                 {"fname": "Emily", "lname": "Lam"},
                 {"fname": "Kendall", "lname": "Medina"},
                 {"fname": "Govind", "lname": "Othayoth"},
                 {"fname": "Hope", "lname": "Pittner"},
-                {"fname": "Gabriella", "lname": "Reynolds"},
                 {"fname": "Arianna", "lname": "Smith"},
                 {"fname": "Tessa", "lname": "Toriz"},
                 {"fname": "Levi", "lname": "Woon"}
@@ -37,7 +36,6 @@
                 {"fname": "Ellie", "lname": "Nguyen"},
                 {"fname": "Benjamin", "lname": "Nielson"},
                 {"fname": "Kensington", "lname": "Owens"},
-                {"fname": "Catherine", "lname": "Perkins"},
                 {"fname": "Christian", "lname": "Quick"},
                 {"fname": "Anna", "lname": "Reimer"},
                 {"fname": "Isabelle", "lname": "Rios"},
@@ -49,17 +47,27 @@
                 {"fname": "Kylie", "lname": "Vo"},
                 {"fname": "Khloe", "lname": "Wilberger"},
                 {"fname": "Keesin", "lname": "Zink"},
-                {"fname": "Galilee", "lname": "Ackman"},
-                {"fname": "Hangyeol", "lname": "Kim"}
+                {"fname": "Galilee","lname": "Ackman"}
             ]
         },
         {
             "name": "sophomores",
             "members": [
-                {"fname": "Kaleb", "lname": "Ballew"},
-                {"fname": "Morgan", "lname": "Bush"},
-                {"fname": "Colin", "lname": "Giambrone"},
-                {"fname": "Sohan", "lname": "Iyer"},
+                {
+                    "fname": "Kaleb",
+                    "lname": "Ballew"
+                },
+                {
+                    "fname": "Morgan",
+                    "lname": "Bush"
+                },
+                {
+                    "fname": "Colin",
+                    "lname": "Giambrone"
+                },
+                {
+                    "fname": "Sohan",
+                    "lname": "Iyer"},
                 {"fname": "Aidan", "lname": "Jones"},
                 {"fname": "Tucker", "lname": "Linton"},
                 {"fname": "Ahaan", "lname": "Nandagawali"},
@@ -69,7 +77,9 @@
                 {"fname": "Rafael Alexander", "lname": "Ramos Salcedo"},
                 {"fname": "Hridyansh", "lname": "Sharma"},
                 {"fname": "Anika", "lname": "Sunkara"},
-                {"fname": "Cora", "lname": "Toriz"}
+                {"fname": "Cora", "lname": "Toriz"},
+                {"fname": "Bryce", "lname": "Linton"},
+                {"fname": "Kashyap", "lname": "Mallinadh Jogiparthi"}   
             ]
         },
         {
@@ -77,7 +87,6 @@
             "members": [
                 {"fname": "Yuvathi", "lname": "Balaji"},
                 {"fname": "Mckenna", "lname": "Brimage"},
-                {"fname": "Daniel", "lname": "Buhin"},
                 {"fname": "Volodymyr", "lname": "Chuiko"},
                 {"fname": "Vireshwar", "lname": "Dave"},
                 {"fname": "Prayan", "lname": "Dhakal"},
@@ -103,7 +112,8 @@
                 {"fname": "Ayaan", "lname": "Vakil"},
                 {"fname": "Ashlyn", "lname": "Yarborough"},
                 {"fname": "Marko", "lname": "Zbyvatel"},
-                {"fname": "Diya", "lname": "Mukundh"}
+                {"fname": "Diya", "lname": "Mukundh"},
+                {"fname": "Nitai", "lname": "Awalegaonkar"}             
             ]
         }
     ],
@@ -177,7 +187,7 @@
                     "lname": "Greer"
                 },
                 {
-                    "fname": "Adam",
+                    "fname": "AJ",
                     "lname": "Hanselman"
                 },
                 {
@@ -211,10 +221,6 @@
                 {
                     "fname": "Hope",
                     "lname": "Pittner"
-                },
-                {
-                    "fname": "Gabriella",
-                    "lname": "Reynolds"
                 },
                 {
                     "fname": "Rijoy",

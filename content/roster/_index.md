@@ -4,7 +4,7 @@ date: 2025-10-17T22:07:58-05:00
 layout: single
 ---
 
-{{< roster "year2027" 0 >}}
+{{< roster "year2027" 1 >}}
  
 ### Roster History
  - [2025-2026 Roster](../archive/roster2026)
