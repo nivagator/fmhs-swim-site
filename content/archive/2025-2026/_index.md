@@ -6,6 +6,7 @@ tags = [ "archive" ]
 <!-- insert season recap -->
 
 # Roster
+[2026 Senior Class](/roster/seniors2026)
 {{< roster "year2026" 0 >}}  
 
 # Swim Meet Schedule 
