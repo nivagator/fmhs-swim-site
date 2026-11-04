@@ -3,13 +3,13 @@ title = 'Booster Info'
 date = 2023-09-15T13:11:50-05:00
 +++
 
-### Booster Club Board 2025-2026  
+### Booster Club Board 2026-2027 
 {{< booster-board >}}
 {{<rawhtml>}}
 <em><a href="mailto:fmhswaterjags@gmail.com">Email the Board: fmhswaterjags@gmail.com</a></em>
 {{</rawhtml>}}
 
-### Booster Club Chairs 2025-2026
+### Booster Club Chairs 2026-2027
 {{< booster-chairs >}}  
 
 ### Links
@@ -22,6 +22,7 @@ date = 2023-09-15T13:11:50-05:00
 ### Booster Club Meeting Materials
 
 #### 2026-2027 Season
+- September 30th, 2026 - {{< target-blank "Board Meeting Minutes" "/meetings/20260930-FMHS_Swim_Dive_Board_Meeting.pdf">}}
 - September 3rd, 2026 - {{< target-blank "Board Meeting Minutes" "/meetings/20260903-FMHS_Swim_Dive_Board_Meeting.pdf">}}
 
 #### 2025-2026 Season
