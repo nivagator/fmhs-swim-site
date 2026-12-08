@@ -1,5 +1,5 @@
 {{ $meetvar := .Get 0 }}
-{{ $meet_data := .Site.Data.meetresults.diveresults }}
+{{ $meet_data := hugo.Data.meetresults.diveresults }}
 {{ with index $meet_data $meetvar}}
 {{ range .results }}
 {{ if .events }}
@@ -18,7 +18,7 @@
     <tr>
     {{ end }}
         <td style="text-align: center;">{{.rank}}</td>
-        <td>{{.lname}}, {{.fname}}</td>
+        <td>{{.fname}} {{.lname}}</td>
         <td>{{.school}}</td>
         <td style="text-align: center;">{{.points}}</td>
     </tr>

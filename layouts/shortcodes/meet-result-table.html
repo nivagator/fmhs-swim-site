@@ -1,6 +1,6 @@
 {{ $meet := .Get 0 }}
 {{ $season := .Get 1 }}
-{{ $data := index .Site.Data.meets $season }}
+{{ $data := index hugo.Data.meets $season }}
 {{ range $key, $value := where $data ".path" $meet }}
 
     {{ if .results }}

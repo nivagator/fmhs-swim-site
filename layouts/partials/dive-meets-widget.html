@@ -1,4 +1,4 @@
-{{ $data := .Site.Data.meetsdive.year2027}}
+{{ $data := hugo.Data.meetsdive.year2027}}
 {{ range (sort $data ".start" "asc" ) }}
 {{ if .results }} 
     <a href="{{.results}}">{{ .start | time.Format ":date_medium" }} {{.title}}</a> @ {{.location}}

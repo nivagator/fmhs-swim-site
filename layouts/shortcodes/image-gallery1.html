@@ -1,0 +1,115 @@
+
+{{ $dir := string (.Get "gallery_dir") }}
+{{ $dirname := print "/static" $dir}}
+
+{{ $dirname }}
+<ul class="image-gallery" style="list-style-type: none;">
+{{ range (readDir $dirname) }}
+  {{- $image := resources.Get (printf "%s/%s" $dir .Name) -}}
+  {{- $imageurl := printf "%s/%s" $dir .Name -}}
+  {{- $imagetitle := index (split .Name ".") 0 -}}
+  
+    <li>
+        <img src='{{ $imageurl }}' alt="{{ $imagetitle }}" title="{{ $imagetitle }}">
+        <span>{{ $imagetitle }}</span>
+
+    </li>
+  
+{{ end }}
+</ul>
+
+
+<!-- (printf "%s/%s" $dir .Name) -->
+ 
+
+<h1>NEW CODE </h1>
+{{ $dir := .Get "gallery_dir" }}        
+{{ $dirname := print "/static" $dir}}
+{{ $files := resources.Match (printf "%s/*" $dirname) }}
+
+<ul class="image-gallery" style="list-style-type: none;">
+{{ range $files }}
+  <!-- {{ (.Fit "200x200 q50").Permalink }}
+  {{ .Permalink }}
+  {{ .Name }}  
+  {{ .MediaType }}   -->
+  <!-- {{- $imagetitle := (path.Base .RelPermalink) | replaceRE "\\.[^\\.]+$" "" -}} -->
+  <li>
+    <!-- <img src='{{ (.Fill "300x300 q50").RelPermalink }}' alt="{{ $imagetitle }}" title="{{ $imagetitle }}"> -->
+    <img src='{{ (.Fill "300x300 q50").Permalink }}' alt="{{ .Name }}" title="{{ .Name }}">
+    <span>{{ $imagetitle }}</span>
+  </li>
+{{ end }}
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul class="image-gallery" style="list-style-type: none;">
+{{ range $files }}
+  {{ .Permalink }}
+  <!-- {{ (.Fit "200x200 q50").Permalink }}
+  {{ .Permalink }}
+  {{ .Name }}  
+  {{ .MediaType }}   -->
+  <!-- {{- $imagetitle := (path.Base .RelPermalink) | replaceRE "\\.[^\\.]+$" "" -}} -->
+  <li>
+    <!-- <img src='{{ (.Fill "300x300 q50").RelPermalink }}' alt="{{ $imagetitle }}" title="{{ $imagetitle }}"> -->
+    <img src='{{ (.Fill "300x300 q50").Permalink }}' alt="{{ .Name }}" title="{{ .Name }}">
+    <span>{{ $imagetitle }}</span>
+  </li>
+{{ end }}
+</ul>
+
+
+
+
+
+
+<h1>NEW CODE </h1>
+{{ $dir := .Get "gallery_dir" }}        
+{{ $dirname := print "assets/" $dir}}
+{{ $files := resources.Match (printf "%s/*" $dir) }}
+<!-- {{ $files := resources.Match "img/20251019-pickleball/*" }} -->
+<!-- {{ $files := resources.Match "img/20251019-pickleball/*" }} -->
+Found: {{ len $files }} <br>
+<!-- {{ $files := resources.Match "gallery1/*" }} -->
+<!-- {{ $filess := resources.Match (printf "%s/*" $dirname) }} -->
+
+<!-- {{ $img := resources.Get "test.jpg" }}
+{{ if $img }}
+  Success: {{ $img.Name }}
+{{ else }}
+  No resource found
+{{ end }} -->
+
+
+<!-- <br>
+<br>
+
+{{ $dir }} <br>
+{{ (printf "%s/*" $dir) }}<br>
+{{ len $files }} <br>
+{{ $files }}<br>
+
+<br>
+<br>
+{{ $dirname }}<br>
+Directory exists? {{ (readDir $dirname) | len }} files <br>
+{{ (printf "%s/*" $dirname) }} <br>
+{{ len $filess }} <br>
+{{ $filess }}<br> -->
+
+{{ range $files }}
+  {{ .Permalink }}<br>
+{{ end }}

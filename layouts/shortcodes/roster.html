@@ -1,6 +1,6 @@
 {{ $year := .Get 0 }}
 {{ $srLinks := .Get 1}}
-{{$data := index .Site.Data.roster $year }}
+{{$data := index hugo.Data.roster $year }}
 <div class="row">
     {{ range $key, $value := $data }}
         {{ if and (eq $srLinks 1) (eq (.name | strings.FirstUpper) "Seniors") }}

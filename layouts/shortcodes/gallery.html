@@ -11,7 +11,7 @@
 
 <!-- {{ $album := .Get 0 }}
 <div class="gallery">
-{{$data := .Site.Data.albums.albums}}
+{{$data := hugo.Data.albums.albums}}
 {{ range $key, $value := $data }}
   {{ if in $value.name $album }}
     {{ range .images}} 
@@ -24,7 +24,7 @@
 
 {{ $album := .Get 0 }}
 <div class="gallery">
-{{$data := .Site.Data.albums.albums}}
+{{$data := hugo.Data.albums.albums}}
 {{ range $key, $value := where $data ".path" $album }}
     {{ range .images}} 
         <img src="/img/albums/{{$value.path}}/{{.name}}">

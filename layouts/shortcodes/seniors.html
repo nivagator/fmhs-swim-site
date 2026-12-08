@@ -1,7 +1,7 @@
 {{ $year := .Get 0 }}
 {{ $classyear := substr $year 4 4 }}
 
-{{$data := index .Site.Data.roster $year }}
+{{$data := index hugo.Data.roster $year }}
 <div class="row">
     {{ range $key, $value := where $data ".name" "seniors" }}
     <div class="grid-container">

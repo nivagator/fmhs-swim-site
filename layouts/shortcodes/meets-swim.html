@@ -12,7 +12,7 @@
       <th class="meet-pictures"></th>
   </tr>
   {{ $season := .Get 0 }}
-  {{ $data := index .Site.Data.meets $season }}
+  {{ $data := index hugo.Data.meets $season }}
   {{ range $key, $value := sort $data ".start" "asc" }}
   <tr>
       <!-- <a href="{{.url}}">{{ .start | time.Format ":date_medium" }} {{.title}}</a> @ {{.location}}<br> -->
