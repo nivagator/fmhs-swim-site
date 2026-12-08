@@ -22,6 +22,7 @@ date = 2023-09-15T13:11:50-05:00
 ### Booster Club Meeting Materials
 
 #### 2026-2027 Season
+- October 28th, 2026 - {{< target-blank "Board Meeting Minutes" "/meetings/20261028-FMHS_Swim_Dive_Board_Meeting.pdf">}}
 - September 30th, 2026 - {{< target-blank "Board Meeting Minutes" "/meetings/20260930-FMHS_Swim_Dive_Board_Meeting.pdf">}}
 - September 3rd, 2026 - {{< target-blank "Board Meeting Minutes" "/meetings/20260903-FMHS_Swim_Dive_Board_Meeting.pdf">}}
 
