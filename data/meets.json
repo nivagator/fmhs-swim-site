@@ -1,16 +1,17 @@
 {
     "year2027": [
         {
-            "title": "Navy & White Intersquad",
+            "title": "Navy & White Intrasquad",
             "season": "year2027",
-            "path": "20261029-intersquad",
+            "path": "20261029-intrasquad",
             "type": "meet",
             "event": "",
-            "url": "/meets/20261029-intersquad",
+            "url": "/meets/20261029-intrasquad",
+            "photos": "https://photos.fmhswaterjags.com/gallery#PgT1c8eC8GFU8L9joQNCpBJR",
             "location": "WAC",
             "start": "2026-10-29",
             "results": {
-                "resultspath": ["20261029-intersquad.pdf"],
+                "resultspath": ["20261029-intrasquad.pdf"],
                 "totalscores": [
                     {
                     "team": [
@@ -29,8 +30,21 @@
             "type": "meet",
             "event": "",
             "url": "/meets/20261105-coppell",
+            "photos": "https://photos.fmhswaterjags.com/gallery#wpg9GccgFdh9EmN33njZOEwL",
             "location": "WAC",
-            "start": "2026-11-05"
+            "start": "2026-11-05",
+            "results": {
+                "resultspath": ["20261105-coppell.pdf"],
+                "totalscores": [
+                    {
+                    "team": [
+                        {"school": "Flower Mound", "points": "304", "place": "1"},
+                        {"school": "Coppell", "points": "248", "place": "2"}
+                    ]
+                    }
+                ]
+                
+            }
         },
         {
             "title": "TISCA",
@@ -39,16 +53,131 @@
             "type": "meet",
             "event": "",
             "url": "/meets/20261119-tisca",
+            "photos": "https://photos.fmhswaterjags.com/gallery#bCMxqaYGDB8fKegZ41MeB4WT",
             "location": "WAC",
             "start": "2026-11-19",
-            "end": "2026-11-21"
+            "end": "2026-11-21",
+            "results": {
+                "resultspath": [
+                    "20261119-tisca.pdf"
+                ],
+                "totalscores": [
+                    {
+                        "girls": [
+                            {
+                                "school": "Flower Mound",
+                                "points": "525",
+                                "place": "1"
+                            },
+                            {
+                                "school": "Southlake Carroll Green",
+                                "points": "447",
+                                "place": "2"
+                            },
+                            {
+                                "school": "Frisco Reedy",
+                                "points": "316",
+                                "place": "3"
+                            },
+                            {
+                                "school": "Keller",
+                                "points": "255",
+                                "place": "4"
+                            },
+                            {
+                                "school": "Bishop Lynch",
+                                "points": "228",
+                                "place": "5"
+                            },
+                            {
+                                "school": "Allen",
+                                "points": "210",
+                                "place": "6"
+                            },
+                            {
+                                "school": "Frisco Wakeland",
+                                "points": "174",
+                                "place": "7"
+                            },
+                            {
+                                "school": "Prosper",
+                                "points": "120",
+                                "place": "8"
+                            },
+                            {
+                                "school": "Aledo",
+                                "points": "105",
+                                "place": "9"
+                            },
+                            {
+                                "school": "Prosper Walnut Grove",
+                                "points": "101",
+                                "place": "10"
+                            }
+                        ],
+                        "boys": [
+                            {
+                                "school": "Keller",
+                                "points": "411",
+                                "place": "1"
+                            },
+                            {
+                                "school": "Frisco Wakeland",
+                                "points": "344",
+                                "place": "2"
+                            },
+                            {
+                                "school": "Marcus",
+                                "points": "329",
+                                "place": "3"
+                            },
+                            {
+                                "school": "Plano West",
+                                "points": "287",
+                                "place": "4"
+                            },
+                            {
+                                "school": "Plano",
+                                "points": "166",
+                                "place": "5"
+                            },
+                            {
+                                "school": "Aledo",
+                                "points": "159",
+                                "place": "6"
+                            },
+                            {
+                                "school": "Jesuit",
+                                "points": "155",
+                                "place": "7"
+                            },
+                            {
+                                "school": "Frisco Reedy",
+                                "points": "140",
+                                "place": "8"
+                            },
+                            {
+                                "school": "Prosper",
+                                "points": "124",
+                                "place": "9"
+                            },
+                            {
+                                "school": "Coppell",
+                                "points": "123",
+                                "place": "10"
+                            }
+                        ]
+                    }
+                ]
+            }
         },
         {
             "title": "vs Frisco Reedy",
             "season": "year2027",
             "path": "20261203-reedy",
             "type": "meet",
-            "event": "",
+            "event": "Senior Night",
+            "photos": "https://photos.fmhswaterjags.com/gallery#2B4Y48GHj2RNPSoIlYhBIKCE",
             "url": "/meets/20261203-reedy",
             "location": "WAC",
             "start": "2026-12-03"
@@ -58,7 +187,6 @@
             "season": "year2027",
             "path": "20261210-marcus",
             "type": "meet",
-            "event": "Senior Night",
             "url": "/meets/20261210-marcus",
             "location": "WAC",
             "start": "2026-12-10"

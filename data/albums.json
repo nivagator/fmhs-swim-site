@@ -337,6 +337,50 @@
         {"type":"file","name":"20260207-region_095.jpg"},
         {"type":"file","name":"20260207-region_114.jpg"}
       ]
+    },
+    {
+      "name": "Intrasquad, October 29, 2026",
+      "season": "year2027",
+      "path": "20261029-intrasquad",
+      "url": "https://photos.fmhswaterjags.com/gallery#PgT1c8eC8GFU8L9joQNCpBJR",
+      "images": [
+        {"type":"file","name":"20261029-intrasquad_037.jpg"},
+        {"type":"file","name":"20261029-intrasquad_047.jpg"},
+        {"type":"file","name":"20261029-intrasquad_075.jpg"}
+      ]
+    },
+    {
+      "name": "Coppell, November 5, 2026",
+      "season": "year2027",
+      "path": "20261105-coppell",
+      "url": "https://photos.fmhswaterjags.com/gallery#wpg9GccgFdh9EmN33njZOEwL",
+      "images": [
+        {"type":"file","name":"20261105-coppell_142.jpg"},
+        {"type":"file","name":"20261105-coppell_056.jpg"},
+        {"type":"file","name":"20261105-coppell_046.jpg"}
+      ]
+    },
+    {
+      "name": "TISCA, November 18-19, 2026",
+      "season": "year2027",
+      "path": "20261118-tisca",
+      "url": "https://photos.fmhswaterjags.com/gallery#bCMxqaYGDB8fKegZ41MeB4WT",
+      "images": [
+        {"type":"file","name":"20261118-tisca_04.jpg"},
+        {"type":"file","name":"20261118-tisca_13.jpg"},
+        {"type":"file","name":"20261118-tisca_29.jpg"}
+      ]
+    },
+    {
+      "name": "Senior Night, December 3, 2026",
+      "season": "year2027",
+      "path": "20261203-reedy",
+      "url": "https://photos.fmhswaterjags.com/gallery#2B4Y48GHj2RNPSoIlYhBIKCE",
+      "images": [
+        {"type":"file","name":"20261203-reedy-020.jpg"},
+        {"type":"file","name":"20261203-reedy-011.jpg"},
+        {"type":"file","name":"20261203-reedy-014.jpg"}
+      ]
     }
   ]
 }
