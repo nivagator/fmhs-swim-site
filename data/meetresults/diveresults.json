@@ -410,5 +410,290 @@
                 "resultsdoc": "/results/20260925-garland-dive.pdf"
             }
         ]
+    },
+    "dive20261107": {
+        "results": [
+            {
+                "events": "Girls 1M Diving Top 10",
+                "indivresults": [
+                    {
+                        "rank": " 1",
+                        "points": "243.60",
+                        "fname": "Thea",
+                        "lname": "Wong",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": " 2",
+                        "points": "233.55",
+                        "fname": "Keesin",
+                        "lname": "Zink",
+                        "school": "Flower Mound"
+                    },
+                    {
+                        "rank": " 3",
+                        "points": "226.30",
+                        "fname": "Calla",
+                        "lname": "Simpao",
+                        "school": "Austin"
+                    },
+                    {
+                        "rank": " 4",
+                        "points": "223.65",
+                        "fname": "Iyla",
+                        "lname": "Davis",
+                        "school": "Austin"
+                    },
+                    {
+                        "rank": " 5",
+                        "points": "198.60",
+                        "fname": "Lillian",
+                        "lname": "Aslanian",
+                        "school": "Bowie"
+                    },
+                    {
+                        "rank": " 6",
+                        "points": "186.05",
+                        "fname": "Sara",
+                        "lname": "Schnieder",
+                        "school": "Bowie"
+                    },
+                    {
+                        "rank": " 7",
+                        "points": "185.00",
+                        "fname": "Corynn",
+                        "lname": "Hamilton",
+                        "school": "A&M Consolidated"
+                    },
+                    {
+                        "rank": " 8",
+                        "points": "162.25",
+                        "fname": "Lillian",
+                        "lname": "Wells",
+                        "school": "Clear Creek"
+                    },
+                    {
+                        "rank": " 9",
+                        "points": "151.15",
+                        "fname": "Addie",
+                        "lname": "Ahrenholtz",
+                        "school": "Leander"
+                    },
+                    {
+                        "rank": " 10",
+                        "points": "149.90",
+                        "fname": "Alyssa",
+                        "lname": "Turchiano",
+                        "school": "Bowie"
+                    }
+                ]
+            }
+        ]
+    },
+    "dive20261119": {
+        "results": [
+            {
+                "events": "Girls 11 Dives Top 10",
+                "indivresults": [
+                    {
+                        "rank": " 1",
+                        "points": "442.05",
+                        "fname": "Presley",
+                        "lname": "Blair",
+                        "school": "Southlake Carroll"
+                    },
+                    {
+                        "rank": " 2",
+                        "points": "394.85",
+                        "fname": "Adriana",
+                        "lname": "Boles",
+                        "school": "John Cooper"
+                    },
+                    {
+                        "rank": " 3",
+                        "points": "393.80",
+                        "fname": "Thea",
+                        "lname": "Wong",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": " 4",
+                        "points": "376.30",
+                        "fname": "Keesin",
+                        "lname": "Zink",
+                        "school": "Flower Mound"
+                    },
+                    {
+                        "rank": " 5",
+                        "points": "372.20",
+                        "fname": "Sophia",
+                        "lname": "Borowski",
+                        "school": "Southlake Carroll"
+                    },
+                    {
+                        "rank": " 6",
+                        "points": "329.80",
+                        "fname": "Kati",
+                        "lname": "Mordhorst",
+                        "school": "Grapevine"
+                    },
+                    {
+                        "rank": " 7",
+                        "points": "309.15",
+                        "fname": "Emma",
+                        "lname": "Looney",
+                        "school": "Plano East"
+                    },
+                    {
+                        "rank": " 8",
+                        "points": "286.80",
+                        "fname": "Rachel",
+                        "lname": "Hakes",
+                        "school": "Southlake Carroll"
+                    },
+                    {
+                        "rank": " 9",
+                        "points": "280.80",
+                        "fname": "Morgan",
+                        "lname": "Sulak",
+                        "school": "Midlothian Heritage"
+                    },
+                    {
+                        "rank": "10",
+                        "points": "279.85",
+                        "fname": "Lakey",
+                        "lname": "Northcutt",
+                        "school": "Southlake Carroll"
+                    }
+                ]
+            }
+        ]
+    },
+    "dive20261203": {
+        "results": [
+            {
+                "events": "Girls 6 Dives Top 10",
+                "indivresults": [
+                    {
+                        "rank": "1",
+                        "points": "223.58",
+                        "fname": "Keesin",
+                        "lname": "Zink",
+                        "school": "Flower Mound"
+                    },
+                    {
+                        "rank": "2",
+                        "points": "223.50",
+                        "fname": "Thea",
+                        "lname": "Wong",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": "3",
+                        "points": "215.85",
+                        "fname": "Ella",
+                        "lname": "Pitts",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "4",
+                        "points": "213.82",
+                        "fname": "Elizabeth",
+                        "lname": "Lipman",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "5",
+                        "points": "191.48",
+                        "fname": "Talia",
+                        "lname": "Reizer",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "6",
+                        "points": "154.13",
+                        "fname": "Olivia",
+                        "lname": "Rainwater",
+                        "school": "Hebron"
+                    },
+                    {
+                        "rank": "7",
+                        "points": "150.67",
+                        "fname": "Kayla",
+                        "lname": "Alexander",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "8",
+                        "points": "146.49",
+                        "fname": "Clara",
+                        "lname": "Woolley",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": "9",
+                        "points": "128.70",
+                        "fname": "Ahana",
+                        "lname": "Prakasha",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "10",
+                        "points": "119.92",
+                        "fname": "Anvika",
+                        "lname": "Kulkarni",
+                        "school": "Frisco Reedy"
+                    }
+                ]
+            },
+            {
+                "events": "Boys 6 Dives Top 10",
+                "indivresults": [
+                    {
+                        "rank": "1",
+                        "points": "286.95",
+                        "fname": "Garrett",
+                        "lname": "Tenney",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": "2",
+                        "points": "255.68",
+                        "fname": "Mason",
+                        "lname": "Fork",
+                        "school": "Hebron"
+                    },
+                    {
+                        "rank": "3",
+                        "points": "200.77",
+                        "fname": "Ayden",
+                        "lname": "McCormick",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": "4",
+                        "points": "191.78",
+                        "fname": "Syris",
+                        "lname": "Abraham",
+                        "school": "Marcus"
+                    },
+                    {
+                        "rank": "5",
+                        "points": "152.48",
+                        "fname": "Evan",
+                        "lname": "Beard",
+                        "school": "Frisco Reedy"
+                    },
+                    {
+                        "rank": "6",
+                        "points": "128.32",
+                        "fname": "Matthew",
+                        "lname": "Roberts",
+                        "school": "Frisco Reedy"
+                    }
+                ]
+            }
+        ]
     }
 }
+
